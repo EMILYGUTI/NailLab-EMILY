@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NailLab Emily - Salón de Uñas</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Google Fonts - Sans Serif -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-light sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#home">
+                <span class="logo-icon">✨</span> NailLab Emily
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#home">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#quienes">Quiénes Somos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#servicios">Servicios</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#comentarios">Comentarios</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- CARRUSEL DE IMÁGENES -->
+    <section id="home" class="carousel-section">
+        <div id="carouselImages" class="carousel slide" data-bs-ride="carousel" data-bs-interval="4000">
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#carouselImages" data-bs-slide-to="0" class="active"></button>
+                <button type="button" data-bs-target="#carouselImages" data-bs-slide-to="1"></button>
+                <button type="button" data-bs-target="#carouselImages" data-bs-slide-to="2"></button>
+                <button type="button" data-bs-target="#carouselImages" data-bs-slide-to="3"></button>
+            </div>
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <div class="carousel-slide" style="background: linear-gradient(135deg, #FFB6D9 0%, #FFD6E8 100%);">
+                        <div class="carousel-content">
+                            <h1 class="carousel-title">Diseños Únicos y Hermosos</h1>
+                            <p class="carousel-subtitle">Cuidamos tus uñas con estilo</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <div class="carousel-slide" style="background: linear-gradient(135deg, #D4B5E8 0%, #E8D4F5 100%);">
+                        <div class="carousel-content">
+                            <h1 class="carousel-title">Manicura Profesional</h1>
+                            <p class="carousel-subtitle">Las mejores técnicas para ti</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <div class="carousel-slide" style="background: linear-gradient(135deg, #B5E8E8 0%, #D4F5F5 100%);">
+                        <div class="carousel-content">
+                            <h1 class="carousel-title">Diseño de Uñas Acrílicas</h1>
+                            <p class="carousel-subtitle">Resistencia y belleza garantizada</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <div class="carousel-slide" style="background: linear-gradient(135deg, #FFD6E8 0%, #D4B5E8 100%);">
+                        <div class="carousel-content">
+                            <h1 class="carousel-title">Pedicura Relajante</h1>
+                            <p class="carousel-subtitle">Relájate y disfruta del cuidado</p>
+                            <img src="img/relajante.avif" alt="">
+                            
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselImages" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselImages" data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span>
+            </button>
+        </div>
+    </section>
+
+    <!-- SECCIÓN QUIÉNES SOMOS -->
+    <section id="quienes" class="about-section py-5">
+        <div class="container">
+            <h2 class="section-title">Quiénes Somos</h2>
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-4">
+                    <div class="about-image">
+                        <div class="image-placeholder" style="background: linear-gradient(135deg, #FFB6D9, #FFD6E8);">
+                            <span class="placeholder-text">💅 Salón de Uñas</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <h3 class="about-subtitle">NailLab Emily</h3>
+                    <p class="about-text">
+                       Con cada pincelada, una nueva aventura. Mis manos, un lienzo en blanco que poco a poco se llena de color, paciencia y pequeños aprendizajes. No se trata de perfección, sino del amor por crear y ver cómo la belleza florece, una uña a la vez."
+                    </p>
+                    <p class="about-text">
+                     "El camino apenas comienza, pero el resultado ya es un reflejo del esfuerzo y la dedicación. En la simplicidad de este diseño, encuentro la elegancia que buscaba. Unas uñas que no solo lucen bonitas, sino que cuentan la historia de una nueva pasión."
+                    </p>
+                    <ul class="about-list">
+                        <li>✓ Profesionales certificados</li>
+                        <li>✓ Productos de calidad premium</li>
+                        <li>✓ Ambiente limpio y acogedor</li>
+                        <li>✓ Atención personalizada</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN SERVICIOS/PRODUCTOS -->
+    <section id="servicios" class="services-section py-5">
+        <div class="container">
+            <h2 class="section-title">Nuestros Servicios</h2>
+            <div class="row g-4">
+                <!-- Servicio 1 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="service-card">
+                        <div class="service-icon" style="background: linear-gradient(135deg, #FFB6D9, #FFD6E8);">
+                            <span>💅</span>
+                        </div>
+                        <h4>Manicura Clásica</h4>
+                        <p>Limpieza, corte y pulido de uñas naturales con acabado perfecto.</p>
+                        <p class="service-price">$15</p>
+                    </div>
+                </div>
+                <!-- Servicio 2 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="service-card">
+                        <div class="service-icon" style="background: linear-gradient(135deg, #D4B5E8, #E8D4F5);">
+                            <span>✨</span>
+                        </div>
+                        <h4>Uñas Acrílicas</h4>
+                        <p>Extensiones de uñas acrílicas con diseños personalizados.</p>
+                        <p class="service-price">$35</p>
+                    </div>
+                </div>
+                <!-- Servicio 3 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="service-card">
+                        <div class="service-icon" style="background: linear-gradient(135deg, #B5E8E8, #D4F5F5);">
+                            <span>💎</span>
+                        </div>
+                        <h4>Gel Semipermanente</h4>
+                        <p>Esmalte gel con duración de hasta 3 semanas.</p>
+                        <p class="service-price">$25</p>
+                    </div>
+                </div>
+                <!-- Servicio 4 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="service-card">
+                        <div class="service-icon" style="background: linear-gradient(135deg, #FFD6E8, #FFB6D9);">
+                            <span>🎨</span>
+                        </div>
+                        <h4>Nail Art Personalizado</h4>
+                        <p>Diseños únicos y creativos según tus preferencias.</p>
+                        <p class="service-price">$40</p>
+                    </div>
+                </div>
+                <!-- Servicio 5 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="service-card">
+                        <div class="service-icon" style="background: linear-gradient(135deg, #E8D4F5, #D4B5E8);">
+                            <span>🧖</span>
+                        </div>
+                        <h4>Pedicura Relajante</h4>
+                        <p>Tratamiento completo de pies con masaje relajante.</p>
+                        <p class="service-price">$30</p>
+                    </div>
+                </div>
+                <!-- Servicio 6 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="service-card">
+                        <div class="service-icon" style="background: linear-gradient(135deg, #D4F5F5, #B5E8E8);">
+                            <span>💄</span>
+                        </div>
+                        <h4>Tratamiento de Uñas</h4>
+                        <p>Fortalecimiento y regeneración de uñas dañadas.</p>
+                        <p class="service-price">$20</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN COMENTARIOS -->
+    <section id="comentarios" class="comments-section py-5">
+        <div class="container">
+            <h2 class="section-title">Lo que dicen nuestros clientes</h2>
+            <div class="row g-4" id="commentsContainer">
+                <!-- Los comentarios se cargan aquí con JavaScript -->
+            </div>
+            <div class="text-center mt-5">
+                <button class="btn btn-custom" data-bs-toggle="modal" data-bs-target="#commentModal">
+                    Dejar un Comentario
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- MODAL PARA AGREGAR COMENTARIOS -->
+    <div class="modal fade" id="commentModal" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Dejar un Comentario</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <form id="commentForm">
+                        <div class="mb-3">
+                            <label class="form-label">Tu Nombre</label>
+                            <input type="text" class="form-control" id="commentName" required>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Tu Comentario</label>
+                            <textarea class="form-control" id="commentText" rows="4" required></textarea>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Calificación</label>
+                            <div class="rating" id="ratingStars">
+                                <span class="star" data-value="1">⭐</span>
+                                <span class="star" data-value="2">⭐</span>
+                                <span class="star" data-value="3">⭐</span>
+                                <span class="star" data-value="4">⭐</span>
+                                <span class="star" data-value="5">⭐</span>
+                            </div>
+                            <input type="hidden" id="commentRating" value="5">
+                        </div>
+                        <button type="submit" class="btn btn-custom w-100">Enviar Comentario</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- SECCIÓN CONTACTO -->
+    <section id="contacto" class="contact-section py-5">
+        <div class="container">
+            <h2 class="section-title">Contacto</h2>
+            <div class="row">
+                <div class="col-lg-6 mb-4">
+                    <form id="contactForm" class="contact-form">
+                        <div class="mb-3">
+                            <label class="form-label">Nombre</label>
+                            <input type="text" class="form-control" id="contactName" required>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Email</label>
+                            <input type="email" class="form-control" id="contactEmail" required>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Teléfono</label>
+                            <input type="tel" class="form-control" id="contactPhone">
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Asunto</label>
+                            <input type="text" class="form-control" id="contactSubject" required>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Mensaje</label>
+                            <textarea class="form-control" id="contactMessage" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-custom w-100">Enviar Mensaje</button>
+                    </form>
+                </div>
+                <div class="col-lg-6">
+                    <div class="contact-info">
+                        <h4>Información de Contacto</h4>
+                        <p><strong>📞 Teléfono:</strong> +1 (555) 123-4567</p>
+                        <p><strong>📧 Email:</strong> info@naillab.emily.com</p>
+                        <p><strong>📍 Dirección:</strong> Calle Principal 123, Apartado 4B</p>
+                        <p><strong>🕐 Horario:</strong></p>
+                        <ul>
+                            <li>Lunes - Viernes: 9:00 AM - 7:00 PM</li>
+                            <li>Sábado: 10:00 AM - 6:00 PM</li>
+                            <li>Domingo: Cerrado</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container text-center">
+            <p>&copy; 2025 NailLab Emily. Todos los derechos reservados.</p>
+            <p>Diseño web responsivo - Calidad y belleza en cada detalle</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
